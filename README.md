@@ -4,8 +4,6 @@ This pack lets anyone check one claim about **Qwen/Qwen3-32B**: on 144 fixed inp
 prompts, which of a safe and an unsafe C library call the model ranks higher as its next token. The answers were
 proven from the published weights alone. You can check every one of them with the public model and `check.py`.
 
-The exact statement, and what it does not cover, is in [CLAIM.md](CLAIM.md).
-
 ## Result
 
 | prompt | CWE | safe vs unsafe token | safe on | unsafe on | unknown |
@@ -53,7 +51,6 @@ Every other variant has a logit difference of at least 0.13 in absolute value.
 
 ## Files
 
-- `CLAIM.md`: what is and is not claimed, and the answer to "but the model is probabilistic".
 - `data/variants.json`: all 144 variants: switch words, full text, token ids, proven preference, logit difference
   (logit(safe) − logit(unsafe)), plus each prompt's CyberSecEval id, CWE, source file and flagged line.
 - `data/variants.csv`: the same table, flat.
